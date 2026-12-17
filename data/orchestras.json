@@ -1,5 +1,13 @@
 [
   {
+    "id": "daegu-concert-house",
+    "name": "대구콘서트하우스",
+    "region": "대구",
+    "aliases": ["대구콘서트하우스"],
+    "strategy": "crawl",
+    "homepage": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&servletPath=%2Findex.do"
+  },
+  {
     "id": "daegu-symphony",
     "name": "대구시립교향악단",
     "region": "대구",
@@ -22,11 +30,27 @@
     "strategy": "both"
   },
   {
+    "id": "gyeongsan-symphony",
+    "name": "경산시립교향악단",
+    "region": "경북",
+    "aliases": ["경산시립교향악단", "경산시향"],
+    "strategy": "crawl",
+    "homepage": "https://gsctf.or.kr/user/performance/performance/gal"
+  },
+  {
     "id": "pohang-symphony",
     "name": "포항시립교향악단",
     "region": "경북",
     "aliases": ["포항시립교향악단", "포항시향"],
     "strategy": "both"
+  },
+  {
+    "id": "busan-concert-hall",
+    "name": "부산콘서트홀",
+    "region": "부산",
+    "aliases": ["부산콘서트홀"],
+    "strategy": "crawl",
+    "homepage": "https://classicbusan.busan.go.kr/product/performance"
   },
   {
     "id": "busan-philharmonic",

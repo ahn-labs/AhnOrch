@@ -1,11 +1,23 @@
 import type { Concert } from './types.ts';
 
-function normalizeKeyPart(value: string): string {
-  return value.replace(/\s+/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
+function normalizeCoreTitle(concert: Concert): string {
+  const withoutOrch = concert.title
+    .replaceAll(concert.orchestraName, '')
+    .replace(/\[(?:부산|대구|경북|경남|창원|진주|포항|김해|통영|경산)\]/g, '')
+    .replace(/\((?:부산|대구|경북|경남|창원|진주|포항|김해|통영|경산)\)/g, '')
+    .replace(/-\s*(?:부산|대구|경북|경남)\s*$/g, '');
+  const core = withoutOrch
+    .replace(/20\d{2}/g, '')
+    .replace(/\s+/g, '')
+    .replace(/[^\p{L}\p{N}]/gu, '')
+    .toLowerCase();
+
+  if (core) return core;
+  return concert.title.replace(/\s+/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
 }
 
 function buildDedupeKey(c: Concert): string {
-  return `${c.orchestraId}|${c.startDate}|${normalizeKeyPart(c.title)}`;
+  return `${c.orchestraId}|${c.startDate}|${normalizeCoreTitle(c)}`;
 }
 
 const SOURCE_PRIORITY: Record<Concert['source'], number> = {
@@ -57,6 +69,8 @@ export function mergeConcerts(params: {
       ...primary,
       // Fill optional fields from secondary source if primary lacks them
       timeInfo: primary.timeInfo ?? secondary.timeInfo,
+      ticketOpenInfo: primary.ticketOpenInfo ?? secondary.ticketOpenInfo,
+      price: primary.price ?? secondary.price,
       cast: primary.cast ?? secondary.cast,
       program: primary.program ?? secondary.program,
       ticketUrl: primary.ticketUrl ?? secondary.ticketUrl,

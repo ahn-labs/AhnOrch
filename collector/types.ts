@@ -20,6 +20,8 @@ export interface Concert {
   startDate: string; // YYYY-MM-DD
   endDate: string;   // YYYY-MM-DD
   timeInfo?: string;
+  ticketOpenInfo?: string;
+  price?: string;
   venue: string;
   cast?: string;
   program?: string;

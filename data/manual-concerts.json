@@ -1,17 +1,1 @@
-[
-  {
-    "id": "manual-gyeongbuk-20261224",
-    "orchestraId": "gyeongbuk-symphony",
-    "orchestraName": "경북도립교향악단",
-    "region": "경북",
-    "title": "[샘플] 경북도립교향악단 송년음악회",
-    "startDate": "2026-12-24",
-    "endDate": "2026-12-24",
-    "timeInfo": "목요일(19:30)",
-    "venue": "경북도청 동락관",
-    "cast": "지휘 미정 · 협연 미정",
-    "program": "베토벤 교향곡 제9번 '합창' 중 4악장 외",
-    "source": "MANUAL",
-    "sourceId": "manual-gyeongbuk-20261224"
-  }
-]
+[]

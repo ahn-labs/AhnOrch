@@ -17,6 +17,8 @@ export interface Concert {
   startDate: string;
   endDate: string;
   timeInfo?: string;
+  ticketOpenInfo?: string;
+  price?: string;
   venue: string;
   cast?: string;
   program?: string;

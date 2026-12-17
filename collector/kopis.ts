@@ -38,6 +38,7 @@ interface KopisDetailItem extends KopisListItem {
   entrpsnmH?: string;
   entrpsnmS?: string;
   dtguidance?: string;
+  pcseguidance?: string;
   sty?: string;
   relates?: { relate?: KopisRelate[] };
 }
@@ -52,6 +53,12 @@ function formatDateParam(date: Date): string {
 function normalizeKopisDate(raw?: string): string {
   if (!raw) return '';
   return raw.replace(/\./g, '-').trim();
+}
+
+function normalizePosterUrl(raw?: string): string | undefined {
+  const trimmed = raw?.trim();
+  if (!trimmed) return undefined;
+  return trimmed.replace(/^http:\/\/(?:www\.)?kopis\.or\.kr\//i, 'https://kopis.or.kr/');
 }
 
 function findMatchingOrchestra(
@@ -150,7 +157,14 @@ export async function collectFromKopis(
 
       // 목록 단계에서 1차 필터링해 불필요한 상세 호출 최소화 가능하지만,
       // 출연진/기획사는 상세에만 있는 경우가 많아 상세 조회 후 매칭합니다.
-      const detail = await fetchDetail(apiKey, summary.mt20id);
+      let detail: KopisDetailItem | undefined;
+      try {
+        detail = await fetchDetail(apiKey, summary.mt20id);
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        console.warn(`[KOPIS] Skipping ${summary.mt20id}: ${msg}`);
+        continue;
+      }
       if (!detail) continue;
 
       const matched = findMatchingOrchestra(kopisOrchestras, [
@@ -177,11 +191,12 @@ export async function collectFromKopis(
         startDate: normalizeKopisDate(detail.prfpdfrom ?? summary.prfpdfrom),
         endDate: normalizeKopisDate(detail.prfpdto ?? summary.prfpdto),
         timeInfo: detail.dtguidance || undefined,
+        price: detail.pcseguidance || undefined,
         venue: detail.fcltynm ?? summary.fcltynm ?? '공연장 미정',
         cast: detail.prfcast || undefined,
         program: detail.sty || undefined,
         ticketUrl: relateUrl || matched.homepage,
-        posterUrl: detail.poster || summary.poster || undefined,
+        posterUrl: normalizePosterUrl(detail.poster || summary.poster),
         source: 'KOPIS',
         sourceId: detail.mt20id,
         updatedAt,

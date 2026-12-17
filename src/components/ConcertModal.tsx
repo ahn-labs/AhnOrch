@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Calendar, ExternalLink, MapPin, Music2, Users, X } from 'lucide-react';
+import { Banknote, Calendar, ExternalLink, MapPin, Music2, Ticket, Users, X } from 'lucide-react';
 import type { Concert } from '../types.ts';
 import {
   formatDateRange,
@@ -7,6 +7,7 @@ import {
   REGION_BADGE_CLASS,
   SOURCE_LABELS,
 } from '../utils/regionStyle.ts';
+import { PosterImage } from './PosterImage.tsx';
 
 interface ConcertModalProps {
   concert: Concert | null;
@@ -45,7 +46,7 @@ export function ConcertModal({ concert, todayIso, onClose }: ConcertModalProps) 
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl sm:p-6 dark:border-neutral-800 dark:bg-neutral-900"
+        className="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl border border-neutral-200 bg-white p-5 shadow-2xl sm:p-6 dark:border-neutral-800 dark:bg-neutral-900"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -57,28 +58,36 @@ export function ConcertModal({ concert, todayIso, onClose }: ConcertModalProps) 
           <X className="h-4 w-4" />
         </button>
 
-        <div className="mb-3 flex flex-wrap items-center gap-1.5 pr-8">
-          <span
-            className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${regionStyle.tag}`}
-          >
-            {concert.region}
-          </span>
-          {dday && (
-            <span className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 tabular-nums dark:border-amber-400/40 dark:bg-amber-400/15 dark:text-amber-300">
-              {dday}
-            </span>
-          )}
-          <span className="rounded-md border border-neutral-200 bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-400">
-            {SOURCE_LABELS[concert.source]}
-          </span>
-        </div>
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
+          <div className="mx-auto aspect-[2/3] w-36 shrink-0 overflow-hidden rounded-xl border border-neutral-200 bg-neutral-100 shadow-sm sm:mx-0 sm:w-40 dark:border-neutral-800 dark:bg-neutral-950">
+            <PosterImage posterUrl={concert.posterUrl} title={concert.title} />
+          </div>
 
-        <h2 className="text-lg font-bold leading-snug text-neutral-900 sm:text-xl dark:text-neutral-50">
-          {concert.title}
-        </h2>
-        <p className="mt-1 text-sm font-semibold text-amber-700 dark:text-amber-300">
-          {concert.orchestraName}
-        </p>
+          <div className="min-w-0 flex-1">
+            <div className="mb-2.5 flex flex-wrap items-center gap-1.5 pr-8">
+              <span
+                className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${regionStyle.tag}`}
+              >
+                {concert.region}
+              </span>
+              {dday && (
+                <span className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 tabular-nums dark:border-amber-400/40 dark:bg-amber-400/15 dark:text-amber-300">
+                  {dday}
+                </span>
+              )}
+              <span className="rounded-md border border-neutral-200 bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-400">
+                {SOURCE_LABELS[concert.source]}
+              </span>
+            </div>
+
+            <h2 className="text-lg font-bold leading-snug text-neutral-900 sm:text-xl dark:text-neutral-50">
+              {concert.title}
+            </h2>
+            <p className="mt-1 text-sm font-semibold text-amber-700 dark:text-amber-300">
+              {concert.orchestraName}
+            </p>
+          </div>
+        </div>
 
         <div className="mt-4 space-y-2.5 rounded-xl border border-neutral-200 bg-neutral-50 p-3.5 text-xs text-neutral-700 sm:text-sm dark:border-neutral-800 dark:bg-neutral-950/60 dark:text-neutral-300">
           <div className="flex items-start gap-2">
@@ -90,8 +99,28 @@ export function ConcertModal({ concert, todayIso, onClose }: ConcertModalProps) 
           </div>
           <div className="flex items-start gap-2">
             <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400 dark:text-neutral-500" />
-            <span>{concert.venue}</span>
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(concert.venue)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="구글 지도에서 보기"
+              className="underline decoration-neutral-300 underline-offset-2 transition hover:text-amber-700 hover:decoration-amber-500 dark:decoration-neutral-700 dark:hover:text-amber-300"
+            >
+              {concert.venue}
+            </a>
           </div>
+          {concert.ticketOpenInfo && (
+            <div className="flex items-start gap-2 font-medium text-cyan-700 dark:text-cyan-300">
+              <Ticket className="mt-0.5 h-4 w-4 shrink-0" />
+              <span>예매 오픈: {concert.ticketOpenInfo}</span>
+            </div>
+          )}
+          {concert.price && (
+            <div className="flex items-start gap-2">
+              <Banknote className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400 dark:text-neutral-500" />
+              <span>티켓 가격: {concert.price}</span>
+            </div>
+          )}
           {concert.cast && (
             <div className="flex items-start gap-2">
               <Users className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400 dark:text-neutral-500" />

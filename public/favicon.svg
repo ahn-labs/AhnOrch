@@ -1,13 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#182230" />
-  <path
-    d="M22 46V21l24-5v25"
-    fill="none"
-    stroke="#e2b857"
-    stroke-width="4"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <circle cx="17" cy="46" r="5" fill="#e2b857" />
-  <circle cx="41" cy="41" r="5" fill="#e2b857" />
+  <!-- Transparent background; classic black & white violin + bow matching AhnCine style -->
+  <g transform="rotate(-18 32 34)">
+    <!-- Pegbox & neck -->
+    <rect x="29.5" y="4" width="5" height="17" rx="2" fill="#111111" stroke="#ffffff" stroke-width="2" />
+    <circle cx="28" cy="8" r="1.6" fill="#ffffff" />
+    <circle cx="36" cy="10" r="1.6" fill="#ffffff" />
+    <circle cx="28" cy="12" r="1.6" fill="#ffffff" />
+
+    <!-- Violin body (figure-eight silhouette) -->
+    <path
+      d="M32 19
+         C24 19, 20 24, 21 29.5
+         C21.5 32.5, 24 33.5, 23.5 36.5
+         C23 39.5, 17 41.5, 17.5 48
+         C18 55, 24 58.5, 32 58.5
+         C40 58.5, 46 55, 46.5 48
+         C47 41.5, 41 39.5, 40.5 36.5
+         C40 33.5, 42.5 32.5, 43 29.5
+         C44 24, 40 19, 32 19 Z"
+      fill="#111111"
+      stroke="#ffffff"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+
+    <!-- Fingerboard -->
+    <rect x="30" y="14" width="4" height="21" rx="1" fill="#ffffff" opacity="0.9" />
+
+    <!-- F-holes -->
+    <path d="M25.5 35 C24 37.5, 26.5 40, 25 42.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M38.5 35 C40 37.5, 37.5 40, 39 42.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Bridge & tailpiece -->
+    <line x1="28.5" y1="40.5" x2="35.5" y2="40.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <polygon points="30,45 34,45 33,55 31,55" fill="#ffffff" opacity="0.88" />
+  </g>
+
+  <!-- Diagonal bow -->
+  <line x1="11" y1="47" x2="55" y2="21" stroke="#111111" stroke-width="4.2" stroke-linecap="round" />
+  <line x1="11" y1="47" x2="55" y2="21" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
 </svg>
