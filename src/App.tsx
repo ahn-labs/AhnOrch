@@ -6,17 +6,15 @@ import { ConcertCard } from './components/ConcertCard.tsx';
 import { ConcertModal } from './components/ConcertModal.tsx';
 import { FilterBar } from './components/FilterBar.tsx';
 import { Header } from './components/Header.tsx';
-import { UpdateModal } from './components/UpdateModal.tsx';
 import type {
   Concert,
   ConcertsSnapshot,
-  DateRangeFilter,
   Region,
   ThemeMode,
   ViewMode,
 } from './types.ts';
 
-const initialSnapshot = snapshotRaw as ConcertsSnapshot;
+const snapshot = snapshotRaw as ConcertsSnapshot;
 const REGIONS: Region[] = ['대구', '경북', '부산', '경남'];
 const THEME_STORAGE_KEY = 'ahnorch:theme:v1';
 
@@ -34,27 +32,12 @@ function getKstTodayIso(): string {
   return kst.toISOString().slice(0, 10);
 }
 
-function matchesDateRange(startDate: string, range: DateRangeFilter, todayIso: string): boolean {
-  if (range === 'all') return true;
-  if (range === 'month') {
-    return startDate.slice(0, 7) === todayIso.slice(0, 7);
-  }
-  const startMs = Date.parse(`${startDate}T00:00:00Z`);
-  const todayMs = Date.parse(`${todayIso}T00:00:00Z`);
-  const diffDays = (startMs - todayMs) / (1000 * 60 * 60 * 24);
-  return diffDays >= 0 && diffDays <= 7;
-}
-
 export default function App() {
   const todayIso = useMemo(() => getKstTodayIso(), []);
-  const [snapshot, setSnapshot] = useState<ConcertsSnapshot>(initialSnapshot);
   const [selectedRegion, setSelectedRegion] = useState<'전체' | Region>('전체');
-  const [dateRange, setDateRange] = useState<DateRangeFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [viewMode, setViewMode] = useState<ViewMode>('list');
   const [selectedConcert, setSelectedConcert] = useState<Concert | null>(null);
-  const [updateModalOpen, setUpdateModalOpen] = useState(false);
-  const [isUpdating, setIsUpdating] = useState(false);
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
 
   useEffect(() => {
@@ -73,7 +56,7 @@ export default function App() {
 
   const upcomingConcerts = useMemo(
     () => snapshot.concerts.filter((c) => c.endDate >= todayIso),
-    [snapshot, todayIso],
+    [todayIso],
   );
 
   const regionCounts = useMemo(() => {
@@ -94,7 +77,6 @@ export default function App() {
     const q = searchQuery.trim().toLowerCase();
     return upcomingConcerts.filter((c) => {
       if (selectedRegion !== '전체' && c.region !== selectedRegion) return false;
-      if (!matchesDateRange(c.startDate, dateRange, todayIso)) return false;
       if (q) {
         const haystack = [c.title, c.orchestraName, c.venue, c.cast, c.program]
           .filter(Boolean)
@@ -104,7 +86,7 @@ export default function App() {
       }
       return true;
     });
-  }, [upcomingConcerts, selectedRegion, dateRange, searchQuery, todayIso]);
+  }, [upcomingConcerts, selectedRegion, searchQuery]);
 
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
@@ -112,8 +94,6 @@ export default function App() {
         updatedAt={snapshot.updatedAt}
         theme={theme}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-        onOpenUpdate={() => setUpdateModalOpen(true)}
-        isUpdating={isUpdating}
       />
 
       <FilterBar
@@ -121,8 +101,6 @@ export default function App() {
         selectedRegion={selectedRegion}
         onSelectRegion={setSelectedRegion}
         regionCounts={regionCounts}
-        dateRange={dateRange}
-        onSelectDateRange={setDateRange}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         viewMode={viewMode}
@@ -146,7 +124,6 @@ export default function App() {
               onClick={() => {
                 setSearchQuery('');
                 setSelectedRegion('전체');
-                setDateRange('all');
               }}
               className="mt-4 rounded-xl border border-neutral-300 bg-white px-4 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
             >
@@ -196,14 +173,6 @@ export default function App() {
         concert={selectedConcert}
         todayIso={todayIso}
         onClose={() => setSelectedConcert(null)}
-      />
-
-      <UpdateModal
-        open={updateModalOpen}
-        onClose={() => setUpdateModalOpen(false)}
-        snapshot={snapshot}
-        onSnapshotUpdated={setSnapshot}
-        onUpdatingChange={setIsUpdating}
       />
     </div>
   );

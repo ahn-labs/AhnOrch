@@ -86,64 +86,66 @@ export function CalendarView({ concerts, todayIso, onSelect }: CalendarViewProps
         </div>
       </div>
 
-      <div className="grid grid-cols-7">
-        {WEEKDAYS.map((day, idx) => (
-          <div
-            key={day}
-            className={`border-r border-b border-neutral-200 bg-neutral-100/80 py-2 text-center text-[11px] font-bold last:border-r-0 dark:border-neutral-800 dark:bg-neutral-950/70 ${
-              idx === 0
-                ? 'text-rose-600 dark:text-rose-400'
-                : idx === 6
-                  ? 'text-sky-600 dark:text-sky-400'
-                  : 'text-neutral-600 dark:text-neutral-400'
-            }`}
-          >
-            {day}
-          </div>
-        ))}
-
-        {cells.map((cell) => {
-          const dayConcerts = concertsByDay.get(cell.iso) ?? [];
-          const isToday = cell.iso === todayIso;
-          return (
+      <div className="overflow-x-auto">
+        <div className="grid min-w-[640px] grid-cols-7 sm:min-w-0">
+          {WEEKDAYS.map((day, idx) => (
             <div
-              key={cell.iso}
-              className={`min-h-[84px] border-r border-b border-neutral-200 p-1.5 sm:min-h-[112px] sm:p-2 dark:border-neutral-800 ${
-                cell.inCurrentMonth
-                  ? 'bg-white dark:bg-neutral-900/40'
-                  : 'bg-neutral-50 text-neutral-400 dark:bg-neutral-950/60 dark:text-neutral-600'
+              key={day}
+              className={`border-r border-b border-neutral-200 bg-neutral-100/80 py-2 text-center text-[11px] font-bold last:border-r-0 dark:border-neutral-800 dark:bg-neutral-950/70 ${
+                idx === 0
+                  ? 'text-rose-600 dark:text-rose-400'
+                  : idx === 6
+                    ? 'text-sky-600 dark:text-sky-400'
+                    : 'text-neutral-600 dark:text-neutral-400'
               }`}
             >
-              <div className="mb-1 flex items-center justify-between">
-                <span
-                  className={`inline-flex h-5 w-5 items-center justify-center rounded-full text-[11px] font-semibold tabular-nums ${
-                    isToday
-                      ? 'bg-amber-400 font-bold text-neutral-950'
-                      : cell.inCurrentMonth
-                        ? 'text-neutral-700 dark:text-neutral-300'
-                        : 'text-neutral-400 dark:text-neutral-600'
-                  }`}
-                >
-                  {cell.day}
-                </span>
-              </div>
-
-              <div className="flex flex-col gap-1">
-                {dayConcerts.map((c) => (
-                  <button
-                    key={c.id}
-                    type="button"
-                    onClick={() => onSelect(c)}
-                    title={`${c.orchestraName}: ${c.title}`}
-                    className={`truncate rounded-md border px-1.5 py-0.5 text-left text-[10px] font-semibold shadow-xs transition hover:opacity-90 ${REGION_BADGE_CLASS[c.region].dot}`}
-                  >
-                    {c.orchestraName}
-                  </button>
-                ))}
-              </div>
+              {day}
             </div>
-          );
-        })}
+          ))}
+
+          {cells.map((cell) => {
+            const dayConcerts = concertsByDay.get(cell.iso) ?? [];
+            const isToday = cell.iso === todayIso;
+            return (
+              <div
+                key={cell.iso}
+                className={`min-h-[96px] border-r border-b border-neutral-200 p-1.5 sm:min-h-[112px] sm:p-2 dark:border-neutral-800 ${
+                  cell.inCurrentMonth
+                    ? 'bg-white dark:bg-neutral-900/40'
+                    : 'bg-neutral-50 text-neutral-400 dark:bg-neutral-950/60 dark:text-neutral-600'
+                }`}
+              >
+                <div className="mb-1 flex items-center justify-between">
+                  <span
+                    className={`inline-flex h-5 w-5 items-center justify-center rounded-full text-[11px] font-semibold tabular-nums ${
+                      isToday
+                        ? 'bg-amber-400 font-bold text-neutral-950'
+                        : cell.inCurrentMonth
+                          ? 'text-neutral-700 dark:text-neutral-300'
+                          : 'text-neutral-400 dark:text-neutral-600'
+                    }`}
+                  >
+                    {cell.day}
+                  </span>
+                </div>
+
+                <div className="flex flex-col gap-1">
+                  {dayConcerts.map((c) => (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => onSelect(c)}
+                      title={`${c.orchestraName}: ${c.title}`}
+                      className={`truncate rounded-md border px-1.5 py-0.5 text-left text-[10px] font-semibold shadow-xs transition hover:opacity-90 ${REGION_BADGE_CLASS[c.region].dot}`}
+                    >
+                      {c.title}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

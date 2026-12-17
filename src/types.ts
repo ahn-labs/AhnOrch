@@ -2,8 +2,6 @@ export type Region = '대구' | '경북' | '부산' | '경남';
 
 export type DataSource = 'KOPIS' | 'CRAWL' | 'MANUAL';
 
-export type DateRangeFilter = 'all' | 'week' | 'month';
-
 export type ViewMode = 'list' | 'calendar';
 
 export type ThemeMode = 'light' | 'dark';
