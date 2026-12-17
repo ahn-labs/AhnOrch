@@ -1,0 +1,84 @@
+{
+  "updatedAt": "2026-12-17T20:09:24+09:00",
+  "sources": [
+    {
+      "name": "kopis",
+      "ok": false,
+      "count": 0,
+      "message": "KOPIS_API_KEY 환경변수가 설정되지 않아 기존 KOPIS 데이터를 유지합니다."
+    },
+    {
+      "name": "manual",
+      "ok": true,
+      "count": 1
+    }
+  ],
+  "concerts": [
+    {
+      "id": "kopis-sample-daegu-1",
+      "orchestraId": "daegu-symphony",
+      "orchestraName": "대구시립교향악단",
+      "region": "대구",
+      "title": "[샘플] 대구시립교향악단 제530회 정기연주회",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "timeInfo": "일요일(17:00)",
+      "venue": "대구콘서트하우스 그랜드홀",
+      "cast": "상임지휘자 백진현",
+      "program": "말러 교향곡 제5번 등",
+      "ticketUrl": "https://www.daeguconcerthouse.or.kr",
+      "source": "KOPIS",
+      "sourceId": "sample-daegu-1",
+      "updatedAt": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "id": "manual-gyeongbuk-20261224",
+      "orchestraId": "gyeongbuk-symphony",
+      "orchestraName": "경북도립교향악단",
+      "region": "경북",
+      "title": "[샘플] 경북도립교향악단 송년음악회",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "timeInfo": "목요일(19:30)",
+      "venue": "경북도청 동락관",
+      "cast": "지휘 미정 · 협연 미정",
+      "program": "베토벤 교향곡 제9번 '합창' 중 4악장 외",
+      "source": "MANUAL",
+      "sourceId": "manual-gyeongbuk-20261224",
+      "updatedAt": "2026-12-17T20:09:24+09:00"
+    },
+    {
+      "id": "kopis-sample-busan-1",
+      "orchestraId": "busan-philharmonic",
+      "orchestraName": "부산시립교향악단",
+      "region": "부산",
+      "title": "[샘플] 부산시립교향악단 송년음악회",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "timeInfo": "화요일(19:30)",
+      "venue": "부산문화회관 대극장",
+      "cast": "부산시립교향악단",
+      "program": "브람스 교향곡 제1번 외",
+      "ticketUrl": "https://www.bscc.or.kr",
+      "source": "KOPIS",
+      "sourceId": "sample-busan-1",
+      "updatedAt": "2026-12-17T08:00:00+09:00"
+    },
+    {
+      "id": "kopis-sample-changwon-1",
+      "orchestraId": "changwon-symphony",
+      "orchestraName": "창원시립교향악단",
+      "region": "경남",
+      "title": "[샘플] 창원시립교향악단 신년음악회",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "timeInfo": "금요일(19:30)",
+      "venue": "성산아트홀 대극장",
+      "cast": "창원시립교향악단",
+      "program": "요한 슈트라우스 2세 왈츠 및 폴카",
+      "source": "KOPIS",
+      "sourceId": "sample-changwon-1",
+      "updatedAt": "2026-12-17T08:00:00+09:00"
+    }
+  ]
+}

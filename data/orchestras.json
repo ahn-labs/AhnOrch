@@ -1,0 +1,67 @@
+[
+  {
+    "id": "daegu-symphony",
+    "name": "대구시립교향악단",
+    "region": "대구",
+    "aliases": ["대구시립교향악단", "대구시향", "Daegu Symphony Orchestra"],
+    "strategy": "kopis",
+    "homepage": "https://www.daeguconcerthouse.or.kr"
+  },
+  {
+    "id": "daegu-mbc-symphony",
+    "name": "대구MBC교향악단",
+    "region": "대구",
+    "aliases": ["대구MBC교향악단", "대구엠비씨교향악단"],
+    "strategy": "both"
+  },
+  {
+    "id": "gyeongbuk-symphony",
+    "name": "경북도립교향악단",
+    "region": "경북",
+    "aliases": ["경북도립교향악단", "경상북도립교향악단", "경북도향"],
+    "strategy": "both"
+  },
+  {
+    "id": "pohang-symphony",
+    "name": "포항시립교향악단",
+    "region": "경북",
+    "aliases": ["포항시립교향악단", "포항시향"],
+    "strategy": "both"
+  },
+  {
+    "id": "busan-philharmonic",
+    "name": "부산시립교향악단",
+    "region": "부산",
+    "aliases": ["부산시립교향악단", "부산시향", "Busan Philharmonic Orchestra"],
+    "strategy": "kopis",
+    "homepage": "https://www.bscc.or.kr"
+  },
+  {
+    "id": "changwon-symphony",
+    "name": "창원시립교향악단",
+    "region": "경남",
+    "aliases": ["창원시립교향악단", "창원시향"],
+    "strategy": "both"
+  },
+  {
+    "id": "jinju-symphony",
+    "name": "진주시립교향악단",
+    "region": "경남",
+    "aliases": ["진주시립교향악단", "진주시향"],
+    "strategy": "both"
+  },
+  {
+    "id": "gimhae-symphony",
+    "name": "김해시립교향악단",
+    "region": "경남",
+    "aliases": ["김해시립교향악단", "김해시향"],
+    "strategy": "both"
+  },
+  {
+    "id": "tongyeong-festival",
+    "name": "통영페스티벌오케스트라",
+    "region": "경남",
+    "aliases": ["통영페스티벌오케스트라", "TFO"],
+    "strategy": "kopis"
+  }
+]
