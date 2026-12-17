@@ -8,6 +8,12 @@ import type { Concert, ConcertsSnapshot, Orchestra, SourceStatus } from './types
 const ROOT = resolve(import.meta.dirname, '..');
 const DATA_DIR = resolve(ROOT, 'data');
 
+try {
+  process.loadEnvFile(resolve(ROOT, '.env'));
+} catch {
+  // .env가 없는 환경(CI 등)에서는 기존 환경변수를 그대로 사용
+}
+
 async function readJson<T>(filePath: string, fallback: T): Promise<T> {
   try {
     const raw = await readFile(filePath, 'utf-8');

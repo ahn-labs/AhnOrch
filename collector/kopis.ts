@@ -72,7 +72,14 @@ async function fetchXml<T>(url: string): Promise<T> {
     throw new Error(`KOPIS HTTP ${res.status} (${url.replace(/service=[^&]+/, 'service=***')})`);
   }
   const xml = await res.text();
-  return parser.parse(xml) as T;
+  const parsed = parser.parse(xml) as T & {
+    dbs?: { db?: Array<{ returncode?: string; errmsg?: string }> };
+  };
+  const errItem = parsed.dbs?.db?.[0];
+  if (errItem?.returncode && errItem.returncode !== '00') {
+    throw new Error(`KOPIS API 오류 (${errItem.returncode}): ${errItem.errmsg ?? 'Unknown error'}`);
+  }
+  return parsed;
 }
 
 async function fetchRegionList(

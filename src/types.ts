@@ -6,6 +6,8 @@ export type DateRangeFilter = 'all' | 'week' | 'month';
 
 export type ViewMode = 'list' | 'calendar';
 
+export type ThemeMode = 'light' | 'dark';
+
 export interface Concert {
   id: string;
   orchestraId: string;

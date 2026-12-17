@@ -3,10 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AhnOrch — 대구·경북·부산·경남 교향악단 공연일정</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>AhnOrch — 대구·경북·부산·경남 교향악단 공연일정</title>
+    <meta
+      name="description"
+      content="대구·경북·부산·경남 지역 교향악단의 공연 일정을 KOPIS와 공식 일정 수집으로 한눈에 모아보는 아카이브"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('ahnorch:theme:v1');
+          if (t !== 'light') document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
   </head>
-  <body>
+  <body class="bg-neutral-50 text-neutral-900 antialiased selection:bg-amber-400/30 selection:text-amber-900 dark:bg-neutral-950 dark:text-neutral-100 dark:selection:text-amber-200">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -1,12 +1,32 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { Music } from 'lucide-react';
 import snapshotRaw from '../data/concerts.json';
 import { CalendarView } from './components/CalendarView.tsx';
 import { ConcertCard } from './components/ConcertCard.tsx';
+import { ConcertModal } from './components/ConcertModal.tsx';
 import { FilterBar } from './components/FilterBar.tsx';
-import type { ConcertsSnapshot, DateRangeFilter, Region, ViewMode } from './types.ts';
+import { Header } from './components/Header.tsx';
+import { UpdateModal } from './components/UpdateModal.tsx';
+import type {
+  Concert,
+  ConcertsSnapshot,
+  DateRangeFilter,
+  Region,
+  ThemeMode,
+  ViewMode,
+} from './types.ts';
 
-const snapshot = snapshotRaw as ConcertsSnapshot;
-const REGIONS: Array<'전체' | Region> = ['전체', '대구', '경북', '부산', '경남'];
+const initialSnapshot = snapshotRaw as ConcertsSnapshot;
+const REGIONS: Region[] = ['대구', '경북', '부산', '경남'];
+const THEME_STORAGE_KEY = 'ahnorch:theme:v1';
+
+function getInitialTheme(): ThemeMode {
+  try {
+    return localStorage.getItem(THEME_STORAGE_KEY) === 'light' ? 'light' : 'dark';
+  } catch {
+    return 'dark';
+  }
+}
 
 function getKstTodayIso(): string {
   const now = new Date();
@@ -14,16 +34,11 @@ function getKstTodayIso(): string {
   return kst.toISOString().slice(0, 10);
 }
 
-function formatUpdatedAt(iso: string): string {
-  return iso.replace('T', ' ').replace('+09:00', ' KST');
-}
-
 function matchesDateRange(startDate: string, range: DateRangeFilter, todayIso: string): boolean {
   if (range === 'all') return true;
   if (range === 'month') {
     return startDate.slice(0, 7) === todayIso.slice(0, 7);
   }
-  // 'week': today ~ today + 7 days
   const startMs = Date.parse(`${startDate}T00:00:00Z`);
   const todayMs = Date.parse(`${todayIso}T00:00:00Z`);
   const diffDays = (startMs - todayMs) / (1000 * 60 * 60 * 24);
@@ -32,15 +47,33 @@ function matchesDateRange(startDate: string, range: DateRangeFilter, todayIso: s
 
 export default function App() {
   const todayIso = useMemo(() => getKstTodayIso(), []);
+  const [snapshot, setSnapshot] = useState<ConcertsSnapshot>(initialSnapshot);
   const [selectedRegion, setSelectedRegion] = useState<'전체' | Region>('전체');
-  const [selectedOrchestra, setSelectedOrchestra] = useState<string>('전체');
   const [dateRange, setDateRange] = useState<DateRangeFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [viewMode, setViewMode] = useState<ViewMode>('list');
+  const [selectedConcert, setSelectedConcert] = useState<Concert | null>(null);
+  const [updateModalOpen, setUpdateModalOpen] = useState(false);
+  const [isUpdating, setIsUpdating] = useState(false);
+  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }, [theme]);
 
   const upcomingConcerts = useMemo(
     () => snapshot.concerts.filter((c) => c.endDate >= todayIso),
-    [todayIso],
+    [snapshot, todayIso],
   );
 
   const regionCounts = useMemo(() => {
@@ -57,21 +90,10 @@ export default function App() {
     return counts;
   }, [upcomingConcerts]);
 
-  const availableOrchestras = useMemo(() => {
-    const set = new Set<string>();
-    for (const c of upcomingConcerts) {
-      if (selectedRegion === '전체' || c.region === selectedRegion) {
-        set.add(c.orchestraName);
-      }
-    }
-    return Array.from(set).sort((a, b) => a.localeCompare(b, 'ko'));
-  }, [upcomingConcerts, selectedRegion]);
-
   const filteredConcerts = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return upcomingConcerts.filter((c) => {
       if (selectedRegion !== '전체' && c.region !== selectedRegion) return false;
-      if (selectedOrchestra !== '전체' && c.orchestraName !== selectedOrchestra) return false;
       if (!matchesDateRange(c.startDate, dateRange, todayIso)) return false;
       if (q) {
         const haystack = [c.title, c.orchestraName, c.venue, c.cast, c.program]
@@ -82,61 +104,107 @@ export default function App() {
       }
       return true;
     });
-  }, [upcomingConcerts, selectedRegion, selectedOrchestra, dateRange, searchQuery, todayIso]);
-
-  const handleRegionChange = (region: '전체' | Region) => {
-    setSelectedRegion(region);
-    setSelectedOrchestra('전체');
-  };
+  }, [upcomingConcerts, selectedRegion, dateRange, searchQuery, todayIso]);
 
   return (
-    <main className="page-shell">
-      <header className="hero">
-        <div className="hero-brand">
-          <div className="brand-mark" aria-hidden="true">
-            AO
-          </div>
-          <div>
-            <h1>AhnOrch</h1>
-            <p className="hero-subtitle">대구 · 경북 · 부산 · 경남 교향악단 공연일정</p>
-          </div>
-        </div>
-
-        <div className="hero-meta">
-          <span className="meta-pill">예정 공연 {filteredConcerts.length}건</span>
-          <span>업데이트: {formatUpdatedAt(snapshot.updatedAt)}</span>
-        </div>
-      </header>
+    <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
+      <Header
+        updatedAt={snapshot.updatedAt}
+        theme={theme}
+        onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+        onOpenUpdate={() => setUpdateModalOpen(true)}
+        isUpdating={isUpdating}
+      />
 
       <FilterBar
         regions={REGIONS}
         selectedRegion={selectedRegion}
-        onSelectRegion={handleRegionChange}
+        onSelectRegion={setSelectedRegion}
         regionCounts={regionCounts}
-        orchestras={availableOrchestras}
-        selectedOrchestra={selectedOrchestra}
-        onSelectOrchestra={setSelectedOrchestra}
         dateRange={dateRange}
         onSelectDateRange={setDateRange}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         viewMode={viewMode}
         onViewModeChange={setViewMode}
+        resultCount={filteredConcerts.length}
+        totalCount={upcomingConcerts.length}
       />
 
-      {filteredConcerts.length === 0 ? (
-        <div className="empty-state">
-          조건에 맞는 예정 공연이 없습니다. 필터를 변경하거나 검색어를 초기화해 보세요.
-        </div>
-      ) : viewMode === 'list' ? (
-        <section className="concert-grid" aria-label="공연 목록">
-          {filteredConcerts.map((concert) => (
-            <ConcertCard key={concert.id} concert={concert} todayIso={todayIso} />
-          ))}
-        </section>
-      ) : (
-        <CalendarView concerts={filteredConcerts} todayIso={todayIso} />
-      )}
-    </main>
+      <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-8">
+        {filteredConcerts.length === 0 ? (
+          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-neutral-300 py-20 text-center dark:border-neutral-800">
+            <Music className="h-10 w-10 text-neutral-400 dark:text-neutral-600" />
+            <p className="mt-3 text-base font-medium text-neutral-700 dark:text-neutral-300">
+              조건에 맞는 예정 공연이 없습니다
+            </p>
+            <p className="mt-1 text-xs text-neutral-500">
+              검색어나 필터 조건을 변경해 보세요.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setSearchQuery('');
+                setSelectedRegion('전체');
+                setDateRange('all');
+              }}
+              className="mt-4 rounded-xl border border-neutral-300 bg-white px-4 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
+            >
+              필터 초기화
+            </button>
+          </div>
+        ) : viewMode === 'list' ? (
+          <section
+            className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3"
+            aria-label="공연 목록"
+          >
+            {filteredConcerts.map((concert) => (
+              <ConcertCard
+                key={concert.id}
+                concert={concert}
+                todayIso={todayIso}
+                onSelect={setSelectedConcert}
+              />
+            ))}
+          </section>
+        ) : (
+          <CalendarView
+            concerts={filteredConcerts}
+            todayIso={todayIso}
+            onSelect={setSelectedConcert}
+          />
+        )}
+      </main>
+
+      <footer className="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500 dark:border-neutral-900">
+        <p>AhnOrch · 대구·경북·부산·경남 교향악단 공연일정 통합 아카이브</p>
+        <p className="mt-1">
+          Schedule data powered by{' '}
+          <a
+            href="https://www.kopis.or.kr/"
+            target="_blank"
+            rel="noreferrer"
+            className="text-neutral-600 underline hover:text-amber-600 dark:text-neutral-400 dark:hover:text-amber-300"
+          >
+            KOPIS
+          </a>{' '}
+          &amp; orchestra official schedules · Updated daily at 08:00 KST.
+        </p>
+      </footer>
+
+      <ConcertModal
+        concert={selectedConcert}
+        todayIso={todayIso}
+        onClose={() => setSelectedConcert(null)}
+      />
+
+      <UpdateModal
+        open={updateModalOpen}
+        onClose={() => setUpdateModalOpen(false)}
+        snapshot={snapshot}
+        onSnapshotUpdated={setSnapshot}
+        onUpdatingChange={setIsUpdating}
+      />
+    </div>
   );
 }

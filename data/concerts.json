@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:21:16+09:00",
+  "updatedAt": "2026-12-17T23:40:01+09:00",
   "sources": [
     {
       "name": "kopis",
@@ -28,7 +28,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303965_261130_132847.jpg",
       "source": "KOPIS",
       "sourceId": "PF303965",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "kopis-PF304933",
@@ -45,7 +45,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304933_261030_133725.jpg",
       "source": "KOPIS",
       "sourceId": "PF304933",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "manual-gyeongbuk-20261224",
@@ -61,7 +61,7 @@
       "program": "베토벤 교향곡 제9번 '합창' 중 4악장 외",
       "source": "MANUAL",
       "sourceId": "manual-gyeongbuk-20261224",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "kopis-PF308877",
@@ -79,7 +79,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308877_261214_134432.jpg",
       "source": "KOPIS",
       "sourceId": "PF308877",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "kopis-PF308447",
@@ -96,7 +96,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308447_261214_163252.gif",
       "source": "KOPIS",
       "sourceId": "PF308447",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "kopis-PF308592",
@@ -113,7 +113,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308592_261209_141503.jpg",
       "source": "KOPIS",
       "sourceId": "PF308592",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     },
     {
       "id": "kopis-PF308559",
@@ -130,7 +130,7 @@
       "posterUrl": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308559_261209_125836.jpg",
       "source": "KOPIS",
       "sourceId": "PF308559",
-      "updatedAt": "2026-12-17T23:21:16+09:00"
+      "updatedAt": "2026-12-17T23:40:01+09:00"
     }
   ]
 }
