@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:32:15+09:00",
+  "updatedAt": "2026-12-18T10:46:01+09:00",
   "sources": [
     {
       "name": "kopis",
@@ -43,7 +43,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF303965_261130_132847.jpg",
       "source": "KOPIS",
       "sourceId": "PF303965",
-      "updatedAt": "2026-12-18T00:32:15+09:00",
+      "updatedAt": "2026-12-18T10:46:01+09:00",
       "cast": "루이스 카스티요-브리세뇨, 박종해 등"
     },
     {
@@ -61,7 +61,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/f01fad16-a8ff-4d55-afea-affb03eb1f22.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253357",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253350",
@@ -78,7 +78,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/a2ffc2b4-3b41-45bb-854d-52069734aa33.png",
       "source": "CRAWL",
       "sourceId": "busan-253350",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253359",
@@ -95,7 +95,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/6cb741c1-2326-45c7-878a-ca252ac418b4.webp",
       "source": "CRAWL",
       "sourceId": "busan-253359",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000002902",
@@ -114,7 +114,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000103590tqUx4rB0&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000002902",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253335",
@@ -131,7 +131,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202610/57fc4a46-efcd-4d04-aa22-96f6c12ec8ef.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253335",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "kopis-PF304933",
@@ -149,7 +149,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF304933_261030_133725.jpg",
       "source": "KOPIS",
       "sourceId": "PF304933",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003066",
@@ -160,15 +160,13 @@
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
       "timeInfo": "목요일(19:30)",
-      "ticketOpenInfo": "2026-11-17 14:00",
       "price": "R석 5만원 / S석 3만원",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "N. Paganini - Caprice No.24\n파가니니 – 카프리스 24번\nE. Séjourné - Concerto for Marimba and String orchetsra\n세죠네 – 마림바 협주곡\nⅢ. Rythmique, Energique\nC. Debussy- Clair de lune\n드뷔시 – 달빛\nJ. Massenet – Méditation from Thaïs\n마스네 – 타이스의 명상곡\nP. Sarasate – Zigeunerweisen\n사라사테 – 지고이네바이젠\nC. Saint-Saëns- Danse Bacchanale from Opera <Samson et Dalila>\n생상스 – 오페라 <삼손과 데릴라> 중 바카날레 춤\nL. Anderson- Sleigh Ride\n르로이 앤더슨 – 썰매 타기\nL. Anderson- A Christmas Festival\n르로이 앤더슨 – 크리스마스 페스티벌\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003066",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000109635O0InHqZH&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003066",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253345",
@@ -185,7 +183,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202610/ec7c1cd6-c7c0-4eec-ad7e-f073158d0a66.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253345",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "kopis-PF308877",
@@ -196,7 +194,7 @@
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
       "timeInfo": "금요일(19:30)",
-      "ticketOpenInfo": "2026-12-17 16:00",
+      "ticketOpenInfo": "12월 17일 오후4시 (합창석 동시오픈)",
       "price": "R석 30,000원, S석 16,000원, H석 10,000원",
       "venue": "대구콘서트하우스 (그랜드홀 (대공연장) )",
       "program": "[PROGRAM]\n로시니 - 오페라 “도둑 까치” 서곡\nG. Rossini – Overture to “La gazza ladra”\n \n요한 슈트라우스 1세 - 자유 행진곡, Op.226\nJ. Strauss Sr. – Freiheits-Marsch, Op.226\n \n요제프 슈트라우스 - 여자의 존엄 왈츠, Op.277\nJ. Strauss – Frauenwürde, Op.277\n \n앤더슨 - 타자기\nL. Anderson – The Typewriter\n\n요한 슈트라우스 2세 – 철거 작업자 폴카, Op.269\nJ. Strauss Jr. – Demolierer, Op.269\n\n크라이슬러 - 사랑의 슬픔 (Vn. 대니 구)\nF. Kreisler – Liebesleid\n\n피아졸라 - 리베르탱고 (Vn. 대니 구)\nA. Piazzolla – Libertango\n \n에두아르트 슈트라우스 – 길을 비켜라! 폴카, Op.45\nE. Strauss – Bahn frei!, Op.45\n \n마스네 - 오페라 “타이스” 중 명상곡 (Vn. 대니 구)\nJ. Massenet – Méditation from “Thaïs”\n \n몬티 - 차르다시 (Vn. 대니 구)\nV. Monti – Csárdás\n \n요한 슈트라우스 2세 - 아름답고 푸른 도나우 왈츠, Op.314\nJ. Strauss Jr. – An der schönen blauen Donau, Op.314\n\n※ 공연의 상세 정보는 내부 사정에 따라 변경될 수 있으며, 초등학생 이상 관람 가능합니다.",
@@ -204,7 +202,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308877_261214_134432.jpg",
       "source": "KOPIS",
       "sourceId": "PF308877",
-      "updatedAt": "2026-12-18T00:32:15+09:00",
+      "updatedAt": "2026-12-18T10:46:01+09:00",
       "cast": "백진현, 대니 구 등"
     },
     {
@@ -222,7 +220,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/4c06747f-f72b-4319-b211-8c65b432c25b.webp",
       "source": "CRAWL",
       "sourceId": "busan-253364",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003080",
@@ -233,15 +231,13 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-16",
       "timeInfo": "토요일(17:00)",
-      "ticketOpenInfo": "2026-12-10 14:00",
       "price": "R석 30,000원/ S석 20,000원",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "A. Corelli – Concerto Grosso Op. 6 No. 1 in D major\n코렐리 – 합주협주곡 D장조, Op. 6 No. 1\nF. Geminiani – Concerto Grosso No. 7 in D minor\n제미니아니 – 합주협주곡 제7번 D단조\nJ. Haydn – Violin Concerto No. 1 in C major, Hob. VIIa:1 (Violin: Yeonah Kim)\n하이든 – 바이올린 협주곡 제1번 C장조, Hob. VIIa:1 (바이올린: 김연아)\nINTERMISSION\nA. Vivaldi – The Four Seasons (Violin: Marco Fiorini)\n비발디 - 바이올린 협주곡집 <사계> (바이올린: 마르코 피오리니, 악장)\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003080",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110753pMv7El0R&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003080",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253362",
@@ -258,7 +254,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202611/573-x-734.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253362",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253354",
@@ -275,7 +271,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202612/필뮤직포스터.webp",
       "source": "CRAWL",
       "sourceId": "busan-253354",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003110",
@@ -294,7 +290,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111143qPc7kahw&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003110",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003089",
@@ -313,7 +309,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111110aDJOvFPk&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003089",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253369",
@@ -330,7 +326,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202612/부산콘서트홀용_온라인_포스터_(573x734)_(1).jpg",
       "source": "CRAWL",
       "sourceId": "busan-253369",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253372",
@@ -347,7 +343,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202612/dfc0599c-ccf5-4323-b736-374e7b0f637c.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253372",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003084",
@@ -360,12 +356,11 @@
       "timeInfo": "토요일(17:00)",
       "price": "미정",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003084",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110727r6beqghn&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003084",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-busan-253355",
@@ -382,7 +377,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/4e707e71-c08f-43bd-aac4-13e41af6a29b.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253355",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003088",
@@ -400,7 +395,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110798D5FDDmrl&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003088",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003085",
@@ -413,12 +408,11 @@
       "timeInfo": "화요일(19:30)",
       "price": "전석 2만원",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003085",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110784FryUW0SI&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003085",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003087",
@@ -431,12 +425,11 @@
       "timeInfo": "수요일(19:30)",
       "price": "전석 1만원",
       "venue": "대구콘서트하우스 (챔버홀)",
-      "program": "본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003087",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110805OtQ8Lv5W&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003087",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "kopis-PF308447",
@@ -454,7 +447,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308447_261214_163252.gif",
       "source": "KOPIS",
       "sourceId": "PF308447",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003105",
@@ -472,7 +465,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110739J7UDgx2f&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003105",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003086",
@@ -485,12 +478,11 @@
       "timeInfo": "일요일(17:00)",
       "price": "미정",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003086",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110791z46hsTnz&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003086",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "kopis-PF308592",
@@ -508,7 +500,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308592_261209_141503.jpg",
       "source": "KOPIS",
       "sourceId": "PF308592",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "kopis-PF308559",
@@ -526,7 +518,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308559_261209_125836.jpg",
       "source": "KOPIS",
       "sourceId": "PF308559",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003111",
@@ -537,15 +529,13 @@
       "startDate": "2027-04-06",
       "endDate": "2027-04-06",
       "timeInfo": "화요일(19:30)",
-      "ticketOpenInfo": "2026-12-23 14:00",
       "price": "전석 1만원",
       "venue": "대구콘서트하우스 (챔버홀)",
-      "program": "본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003111",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111117EcPVcag6&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003111",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003081",
@@ -556,15 +546,13 @@
       "startDate": "2027-04-15",
       "endDate": "2027-04-15",
       "timeInfo": "목요일(19:30)",
-      "ticketOpenInfo": "2026-12-23 14:00",
       "price": "R석 15만원/ S석 13만원/ A석 10만원/ B석 7만원",
       "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "L. Beethoven – Piano Concerto No.4 in G Major, Op.58\n베토벤 - 피아노 협주곡 4번 G장조, Op.58\nⅠ. Allegro moderato\nⅡ. Andante con moto\nⅢ. Rondo vivace\nINTERMISSION\nL. Beethoven – Symphony No.5 in c minor, Op.67\n베토벤 – 교향곡 5번 c단조, Op.67\nⅠ. Allegro con brio\nⅡ. Andante con moto\nⅢ. Allegro\nⅣ. Allegro – Presto\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003081",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110760NYbRnyvn&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003081",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003101",
@@ -575,15 +563,13 @@
       "startDate": "2027-04-15",
       "endDate": "2027-04-15",
       "timeInfo": "목요일(19:30)",
-      "ticketOpenInfo": "2026-12-23 14:00",
       "price": "전석 2만원",
       "venue": "대구콘서트하우스 (챔버홀)",
-      "program": "C. Schumann - 3 Romances for violin and piano, Op. 22\n슈만 – 바이올린과 피아노를 위한 3개의 로망스 Op. 22\nL. Boulanger - 2 Pieces for violin & piano\n불랑제 – 바이올린과 피아노를 위한 2개의 소품\nR. Strauss - Violin Sonata in E♭ Major, Op. 18\n슈트라우스 – 바이올린 소나타 E♭ 장조, Op.18\nR. Schumann – Fantasiestücke, Op. 73\n슈만 – 환상소곡집, Op. 73\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003101",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_0000000001111033RllIAAH&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003101",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003109",
@@ -602,7 +588,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111136lXmNv1oS&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003109",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003102",
@@ -621,7 +607,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111096BrsqOwix&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003102",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003108",
@@ -640,7 +626,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111129tvHi8Lvy&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003108",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003104",
@@ -651,15 +637,13 @@
       "startDate": "2027-06-17",
       "endDate": "2027-06-17",
       "timeInfo": "목요일(19:30)",
-      "ticketOpenInfo": "2026-12-23 14:00",
       "price": "전석 2만원",
       "venue": "대구콘서트하우스 (챔버홀)",
-      "program": "F. Kreisler - Praeludium and Allegro in the Style of Pugnani\n크라이슬러 – 푸냐니 스타일의 프렐류디움과 알레그로\nMarche miniature viennoise\n빈의 작은 행진곡\nSyncopation\n싱코페이션\nThree Old Viennese Dances\n빈의 옛 무곡 세 곡\nNo. 1 Liebesfreud\n사랑의 기쁨\nNo. 2 Liebesleid\n사랑의 슬픔\nNo. 3 Schön Rosmarin\n아름다운 로즈마린\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
       "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003104",
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000111084Da6aZVkN&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003104",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003082",
@@ -677,7 +661,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_000000000110746yIGIjZzy&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003082",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003083",
@@ -695,7 +679,7 @@
       "posterUrl": "https://www.daeguconcerthouse.or.kr/icms/file/getImage.do?atchFileId=FILE_0000000001107728AlWNIIJ&fileSn=0",
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003083",
-      "updatedAt": "2026-12-18T00:32:15+09:00"
+      "updatedAt": "2026-12-18T10:46:01+09:00"
     }
   ]
 }
