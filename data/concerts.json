@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-18T10:46:01+09:00",
+  "updatedAt": "2026-12-19T10:41:45+09:00",
   "sources": [
     {
       "name": "kopis",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "crawl:daegu-concert-house",
-      "ok": true,
-      "count": 21
+      "ok": false,
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "name": "crawl:gyeongsan-symphony",
@@ -19,7 +20,7 @@
     {
       "name": "crawl:busan-concert-hall",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "manual",
@@ -28,24 +29,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "kopis-PF303965",
-      "orchestraId": "busan-philharmonic",
-      "orchestraName": "부산시립교향악단",
-      "region": "부산",
-      "title": "제636회 부산시립교향악단 정기연주회 [부산]",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "timeInfo": "금요일(19:30)",
-      "price": "R석 30,000원, S석 20,000원, A석 10,000원",
-      "venue": "부산콘서트홀 (콘서트홀)",
-      "ticketUrl": "https://classicbusan.busan.go.kr/product/performance/253331",
-      "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF303965_261130_132847.jpg",
-      "source": "KOPIS",
-      "sourceId": "PF303965",
-      "updatedAt": "2026-12-18T10:46:01+09:00",
-      "cast": "루이스 카스티요-브리세뇨, 박종해 등"
-    },
     {
       "id": "crawl-busan-253357",
       "orchestraId": "busan-concert-hall",
@@ -61,7 +44,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/f01fad16-a8ff-4d55-afea-affb03eb1f22.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253357",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-busan-253350",
@@ -78,7 +61,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/a2ffc2b4-3b41-45bb-854d-52069734aa33.png",
       "source": "CRAWL",
       "sourceId": "busan-253350",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-busan-253359",
@@ -95,7 +78,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/6cb741c1-2326-45c7-878a-ca252ac418b4.webp",
       "source": "CRAWL",
       "sourceId": "busan-253359",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000002902",
@@ -131,7 +114,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202610/57fc4a46-efcd-4d04-aa22-96f6c12ec8ef.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253335",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "kopis-PF304933",
@@ -149,7 +132,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF304933_261030_133725.jpg",
       "source": "KOPIS",
       "sourceId": "PF304933",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003066",
@@ -183,7 +166,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202610/ec7c1cd6-c7c0-4eec-ad7e-f073158d0a66.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253345",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "kopis-PF308877",
@@ -194,16 +177,15 @@
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
       "timeInfo": "금요일(19:30)",
-      "ticketOpenInfo": "12월 17일 오후4시 (합창석 동시오픈)",
       "price": "R석 30,000원, S석 16,000원, H석 10,000원",
       "venue": "대구콘서트하우스 (그랜드홀 (대공연장) )",
+      "cast": "백진현, 대니 구 등",
       "program": "[PROGRAM]\n로시니 - 오페라 “도둑 까치” 서곡\nG. Rossini – Overture to “La gazza ladra”\n \n요한 슈트라우스 1세 - 자유 행진곡, Op.226\nJ. Strauss Sr. – Freiheits-Marsch, Op.226\n \n요제프 슈트라우스 - 여자의 존엄 왈츠, Op.277\nJ. Strauss – Frauenwürde, Op.277\n \n앤더슨 - 타자기\nL. Anderson – The Typewriter\n\n요한 슈트라우스 2세 – 철거 작업자 폴카, Op.269\nJ. Strauss Jr. – Demolierer, Op.269\n\n크라이슬러 - 사랑의 슬픔 (Vn. 대니 구)\nF. Kreisler – Liebesleid\n\n피아졸라 - 리베르탱고 (Vn. 대니 구)\nA. Piazzolla – Libertango\n \n에두아르트 슈트라우스 – 길을 비켜라! 폴카, Op.45\nE. Strauss – Bahn frei!, Op.45\n \n마스네 - 오페라 “타이스” 중 명상곡 (Vn. 대니 구)\nJ. Massenet – Méditation from “Thaïs”\n \n몬티 - 차르다시 (Vn. 대니 구)\nV. Monti – Csárdás\n \n요한 슈트라우스 2세 - 아름답고 푸른 도나우 왈츠, Op.314\nJ. Strauss Jr. – An der schönen blauen Donau, Op.314\n\n※ 공연의 상세 정보는 내부 사정에 따라 변경될 수 있으며, 초등학생 이상 관람 가능합니다.",
       "ticketUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017526",
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308877_261214_134432.jpg",
       "source": "KOPIS",
       "sourceId": "PF308877",
-      "updatedAt": "2026-12-18T10:46:01+09:00",
-      "cast": "백진현, 대니 구 등"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-busan-253364",
@@ -220,7 +202,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/4c06747f-f72b-4319-b211-8c65b432c25b.webp",
       "source": "CRAWL",
       "sourceId": "busan-253364",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003080",
@@ -254,7 +236,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202611/573-x-734.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253362",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-busan-253354",
@@ -271,7 +253,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202612/필뮤직포스터.webp",
       "source": "CRAWL",
       "sourceId": "busan-253354",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003110",
@@ -326,7 +308,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Perf/202612/부산콘서트홀용_온라인_포스터_(573x734)_(1).jpg",
       "source": "CRAWL",
       "sourceId": "busan-253369",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-busan-253372",
@@ -343,7 +325,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202612/dfc0599c-ccf5-4323-b736-374e7b0f637c.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253372",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003084",
@@ -377,7 +359,7 @@
       "posterUrl": "https://classicbusan.busan.go.kr/Down/Rent/202611/4e707e71-c08f-43bd-aac4-13e41af6a29b.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253355",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003088",
@@ -447,7 +429,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308447_261214_163252.gif",
       "source": "KOPIS",
       "sourceId": "PF308447",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003105",
@@ -500,7 +482,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308592_261209_141503.jpg",
       "source": "KOPIS",
       "sourceId": "PF308592",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "kopis-PF308559",
@@ -518,7 +500,7 @@
       "posterUrl": "https://kopis.or.kr/upload/pfmPoster/PF_PF308559_261209_125836.jpg",
       "source": "KOPIS",
       "sourceId": "PF308559",
-      "updatedAt": "2026-12-18T10:46:01+09:00"
+      "updatedAt": "2026-12-19T10:41:45+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003111",
