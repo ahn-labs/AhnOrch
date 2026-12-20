@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Music } from 'lucide-react';
 import snapshotRaw from '../data/concerts.json';
 import { CalendarView } from './components/CalendarView.tsx';
@@ -39,6 +39,7 @@ export default function App() {
   const [viewMode, setViewMode] = useState<ViewMode>('list');
   const [selectedConcert, setSelectedConcert] = useState<Concert | null>(null);
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -89,85 +90,91 @@ export default function App() {
   }, [upcomingConcerts, selectedRegion, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
+    <div className="flex h-dvh flex-col overflow-hidden bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
       <Header
         updatedAt={snapshot.updatedAt}
         theme={theme}
         onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+        scrollContainerRef={scrollContainerRef}
       />
 
-      <FilterBar
-        regions={REGIONS}
-        selectedRegion={selectedRegion}
-        onSelectRegion={setSelectedRegion}
-        regionCounts={regionCounts}
-        searchQuery={searchQuery}
-        onSearchChange={setSearchQuery}
-        viewMode={viewMode}
-        onViewModeChange={setViewMode}
-        resultCount={filteredConcerts.length}
-        totalCount={upcomingConcerts.length}
-      />
+      <div
+        ref={scrollContainerRef}
+        className="min-h-0 flex-1 overflow-y-auto overscroll-y-none"
+      >
+        <FilterBar
+          regions={REGIONS}
+          selectedRegion={selectedRegion}
+          onSelectRegion={setSelectedRegion}
+          regionCounts={regionCounts}
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          viewMode={viewMode}
+          onViewModeChange={setViewMode}
+          resultCount={filteredConcerts.length}
+          totalCount={upcomingConcerts.length}
+        />
 
-      <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-8">
-        {filteredConcerts.length === 0 ? (
-          <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-neutral-300 py-20 text-center dark:border-neutral-800">
-            <Music className="h-10 w-10 text-neutral-400 dark:text-neutral-600" />
-            <p className="mt-3 text-base font-medium text-neutral-700 dark:text-neutral-300">
-              조건에 맞는 예정 공연이 없습니다
-            </p>
-            <p className="mt-1 text-xs text-neutral-500">
-              검색어나 필터 조건을 변경해 보세요.
-            </p>
-            <button
-              type="button"
-              onClick={() => {
-                setSearchQuery('');
-                setSelectedRegion('전체');
-              }}
-              className="mt-4 rounded-xl border border-neutral-300 bg-white px-4 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
+        <main className="mx-auto max-w-7xl px-3 py-4 sm:px-6 sm:py-8">
+          {filteredConcerts.length === 0 ? (
+            <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-neutral-300 py-20 text-center dark:border-neutral-800">
+              <Music className="h-10 w-10 text-neutral-400 dark:text-neutral-600" />
+              <p className="mt-3 text-base font-medium text-neutral-700 dark:text-neutral-300">
+                조건에 맞는 예정 공연이 없습니다
+              </p>
+              <p className="mt-1 text-xs text-neutral-500">
+                검색어나 필터 조건을 변경해 보세요.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSearchQuery('');
+                  setSelectedRegion('전체');
+                }}
+                className="mt-4 rounded-xl border border-neutral-300 bg-white px-4 py-2 text-xs font-medium text-neutral-800 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
+              >
+                필터 초기화
+              </button>
+            </div>
+          ) : viewMode === 'list' ? (
+            <section
+              className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3"
+              aria-label="공연 목록"
             >
-              필터 초기화
-            </button>
-          </div>
-        ) : viewMode === 'list' ? (
-          <section
-            className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3"
-            aria-label="공연 목록"
-          >
-            {filteredConcerts.map((concert) => (
-              <ConcertCard
-                key={concert.id}
-                concert={concert}
-                todayIso={todayIso}
-                onSelect={setSelectedConcert}
-              />
-            ))}
-          </section>
-        ) : (
-          <CalendarView
-            concerts={filteredConcerts}
-            todayIso={todayIso}
-            onSelect={setSelectedConcert}
-          />
-        )}
-      </main>
+              {filteredConcerts.map((concert) => (
+                <ConcertCard
+                  key={concert.id}
+                  concert={concert}
+                  todayIso={todayIso}
+                  onSelect={setSelectedConcert}
+                />
+              ))}
+            </section>
+          ) : (
+            <CalendarView
+              concerts={filteredConcerts}
+              todayIso={todayIso}
+              onSelect={setSelectedConcert}
+            />
+          )}
+        </main>
 
-      <footer className="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500 dark:border-neutral-900">
-        <p>AhnOrch · 대구·경북·부산·경남 교향악단 공연일정 통합 아카이브</p>
-        <p className="mt-1">
-          Schedule data powered by{' '}
-          <a
-            href="https://www.kopis.or.kr/"
-            target="_blank"
-            rel="noreferrer"
-            className="text-neutral-600 underline hover:text-amber-600 dark:text-neutral-400 dark:hover:text-amber-300"
-          >
-            KOPIS
-          </a>{' '}
-          &amp; orchestra official schedules · Updated daily at 08:00 KST.
-        </p>
-      </footer>
+        <footer className="border-t border-neutral-200 py-8 text-center text-xs text-neutral-500 dark:border-neutral-900">
+          <p>AhnOrch · 대구·경북·부산·경남 교향악단 공연일정 통합 아카이브</p>
+          <p className="mt-1">
+            Schedule data powered by{' '}
+            <a
+              href="https://www.kopis.or.kr/"
+              target="_blank"
+              rel="noreferrer"
+              className="text-neutral-600 underline hover:text-amber-600 dark:text-neutral-400 dark:hover:text-amber-300"
+            >
+              KOPIS
+            </a>{' '}
+            &amp; orchestra official schedules · Updated daily at 08:00 KST.
+          </p>
+        </footer>
+      </div>
 
       <ConcertModal
         concert={selectedConcert}

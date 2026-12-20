@@ -4,10 +4,46 @@
 @layer base {
   :root {
     color-scheme: light;
+    /* Classic Concert & Champagne Gold (Light - Warm Ivory & Deep Charcoal) */
+    --color-neutral-50: #faf8f5;
+    --color-neutral-100: #f3efe7;
+    --color-neutral-200: #e7e2d8;
+    --color-neutral-300: #d5cec0;
+    --color-neutral-400: #8c8477;
+    --color-neutral-500: #6b6459;
+    --color-neutral-600: #4d473e;
+    --color-neutral-700: #35302a;
+    --color-neutral-800: #24201c;
+    --color-neutral-900: #1c1917;
+    --color-neutral-950: #12100e;
+
+    --color-amber-300: #eed27a;
+    --color-amber-400: #e5c158;
+    --color-amber-500: #d4a63c;
+    --color-amber-600: #b45309;
+    --color-amber-700: #92400e;
+    --color-amber-800: #78350f;
   }
 
   :root.dark {
     color-scheme: dark;
+    /* Classic Concert & Champagne Gold (Dark - Obsidian & Deep Slate) */
+    --color-neutral-50: #f7f5f0;
+    --color-neutral-100: #ede9e0;
+    --color-neutral-200: #dcd6ca;
+    --color-neutral-300: #b8b2a6;
+    --color-neutral-400: #8e8a82;
+    --color-neutral-500: #6c6a66;
+    --color-neutral-600: #4e505c;
+    --color-neutral-700: #343746;
+    --color-neutral-800: #242734;
+    --color-neutral-900: #14161d;
+    --color-neutral-950: #0b0c10;
+  }
+
+  html,
+  body {
+    overscroll-behavior-y: none;
   }
 
   body {

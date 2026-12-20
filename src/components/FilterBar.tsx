@@ -27,11 +27,15 @@ export function FilterBar({
   resultCount,
   totalCount,
 }: FilterBarProps) {
+  const pillShape = 'rounded-tl-lg rounded-br-lg rounded-tr-xs rounded-bl-xs';
+  const inactivePillClass =
+    'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200';
+
   return (
-    <section className="z-20 border-b border-neutral-200 bg-white/90 backdrop-blur-md sm:sticky sm:top-0 dark:border-neutral-800/80 dark:bg-neutral-950/90">
-      <div className="mx-auto flex max-w-7xl flex-col gap-2.5 px-3 py-2.5 sm:gap-3 sm:px-6 sm:py-3.5">
+    <section className="border-b border-neutral-200 bg-white/90 backdrop-blur-md dark:border-neutral-800/80 dark:bg-neutral-950/90">
+      <div className="mx-auto flex max-w-7xl flex-col gap-1.5 px-2.5 py-2 sm:gap-2.5 sm:px-6 sm:py-3.5">
         {/* Top Row: Compact Search + View Toggle + Result Count */}
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <div className="relative w-44 shrink-0 sm:w-64">
             <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-neutral-400 sm:left-3 sm:h-4 sm:w-4 dark:text-neutral-500" />
             <input
@@ -39,7 +43,7 @@ export function FilterBar({
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="공연, 악단, 공연장 검색"
-              className="w-full rounded-xl border border-neutral-200 bg-neutral-100/80 py-1.5 pr-7 pl-8 text-xs text-neutral-900 placeholder-neutral-400 outline-none transition focus:border-amber-500/70 focus:ring-2 focus:ring-amber-500/20 sm:py-2 sm:pr-8 sm:pl-9 sm:text-sm dark:border-neutral-800 dark:bg-neutral-900/90 dark:text-neutral-100 dark:placeholder-neutral-500 dark:focus:border-amber-500/60"
+              className="w-full rounded-xl border border-neutral-200 bg-neutral-100/80 py-1 pr-7 pl-7 text-[11px] leading-tight text-neutral-900 placeholder-neutral-400 outline-none transition focus:border-amber-500/70 focus:ring-2 focus:ring-amber-500/20 sm:py-2 sm:pr-9 sm:pl-9 sm:text-sm dark:border-neutral-800 dark:bg-neutral-900/90 dark:text-neutral-100 dark:placeholder-neutral-500 dark:focus:border-amber-500/60"
             />
             {searchQuery && (
               <button
@@ -62,7 +66,7 @@ export function FilterBar({
                 ? '현재 리스트 보기 (클릭하여 캘린더 보기로 전환)'
                 : '현재 캘린더 보기 (클릭하여 리스트 보기로 전환)'
             }
-            className="inline-flex items-center gap-0.5 rounded-xl border border-neutral-200 bg-neutral-100 p-0.5 transition hover:border-neutral-300 sm:p-1 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-neutral-700"
+            className="inline-flex shrink-0 items-center gap-0.5 rounded-xl border border-neutral-200 bg-neutral-100 p-0.5 transition hover:border-neutral-300 sm:p-1 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-neutral-700"
           >
             <span
               className={`rounded-lg p-1 transition sm:p-1.5 ${
@@ -84,27 +88,28 @@ export function FilterBar({
             </span>
           </button>
 
-          <span className="ml-auto text-[11px] text-neutral-500 tabular-nums sm:text-xs dark:text-neutral-400">
-            검색 결과 <strong className="text-neutral-900 dark:text-neutral-200">{resultCount}</strong>건
+          <span className="ml-auto shrink-0 text-[10px] leading-tight text-neutral-500 tabular-nums sm:text-xs dark:text-neutral-400">
+            <span className="hidden sm:inline">검색 결과 </span>
+            <strong className="text-neutral-900 dark:text-neutral-200">{resultCount}</strong>건
           </span>
         </div>
 
-        {/* Region Filter Row */}
-        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        {/* Region Filter Row matching AhnCine pill shape & compact rhythm */}
+        <div className="flex flex-wrap items-center gap-1 sm:gap-1.5">
           <button
             type="button"
             onClick={() => onSelectRegion('전체')}
-            className={`inline-flex items-center gap-1 rounded-xl border px-3 py-1 text-[11px] font-semibold transition sm:px-3.5 sm:py-1.5 sm:text-xs ${
+            className={`inline-flex shrink-0 items-center gap-1 border px-2 py-0.5 text-[10px] leading-tight font-semibold tracking-tight transition sm:gap-1.5 sm:px-3 sm:py-1 sm:text-xs ${pillShape} ${
               selectedRegion === '전체'
-                ? 'border-amber-400 bg-amber-50 text-amber-900 shadow-sm dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200 dark:shadow-amber-500/10'
-                : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900/90 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
+                ? 'border-amber-400 bg-amber-50 text-amber-800 dark:border-amber-400/60 dark:bg-amber-400/15 dark:text-amber-200'
+                : inactivePillClass
             }`}
           >
             <span>전체</span>
-            <span className="text-[10px] opacity-75 tabular-nums sm:text-[11px]">{totalCount}건</span>
+            <span className="text-[9px] opacity-70 tabular-nums sm:text-[10px]">{totalCount}</span>
           </button>
 
-          <span className="hidden items-center gap-1 text-xs font-medium text-neutral-500 sm:inline-flex dark:text-neutral-400">
+          <span className="hidden items-center gap-1 px-1 text-xs font-medium text-neutral-500 sm:inline-flex dark:text-neutral-400">
             <MapPin className="h-3.5 w-3.5 shrink-0 text-amber-500 dark:text-amber-400/80" />
             <span>권역</span>
           </span>
@@ -117,14 +122,12 @@ export function FilterBar({
                 key={region}
                 type="button"
                 onClick={() => onSelectRegion(active ? '전체' : region)}
-                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition sm:gap-1.5 sm:px-3 sm:text-xs ${
-                  active
-                    ? REGION_BADGE_CLASS[region].active
-                    : 'border-neutral-200 bg-neutral-100 text-neutral-600 hover:border-neutral-300 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400 dark:hover:border-neutral-700 dark:hover:text-neutral-200'
+                className={`inline-flex shrink-0 items-center gap-1 border px-2 py-0.5 text-[10px] leading-tight font-medium tracking-tight transition sm:gap-1.5 sm:px-3 sm:py-1 sm:text-xs ${pillShape} ${
+                  active ? REGION_BADGE_CLASS[region].active : inactivePillClass
                 }`}
               >
                 <span>{region}</span>
-                <span className="text-[10px] opacity-70 tabular-nums">{count}</span>
+                <span className="text-[9px] opacity-70 tabular-nums sm:text-[10px]">{count}</span>
               </button>
             );
           })}
