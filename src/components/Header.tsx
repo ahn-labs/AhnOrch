@@ -13,6 +13,12 @@ function formatUpdatedAt(iso: string): string {
   return iso.replace('T', ' ').replace('+09:00', ' KST');
 }
 
+function formatCompactUpdatedAt(iso: string): string {
+  // "2026-12-20T15:00:00+09:00" -> "12.20 15:00"
+  const m = iso.match(/^\d{4}-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
+  return m ? `${m[1]}.${m[2]} ${m[3]}` : formatUpdatedAt(iso);
+}
+
 export function Header({
   updatedAt,
   theme,
@@ -74,11 +80,12 @@ export function Header({
 
           <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
             <span
-              className="hidden items-center gap-1 rounded-md border border-neutral-200 bg-neutral-100 px-2 py-1 text-[11px] font-medium text-neutral-600 sm:inline-flex dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400"
-              title="마지막 데이터 갱신 시각"
+              className="inline-flex items-center gap-1 rounded-md border border-neutral-200 bg-neutral-100 px-1.5 py-1 text-[10px] font-medium text-neutral-600 tabular-nums sm:px-2 sm:text-[11px] dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-400"
+              title={`마지막 데이터 갱신: ${formatUpdatedAt(updatedAt)}`}
             >
-              <CalendarClock className="h-3 w-3 text-amber-600 dark:text-amber-400" />
-              <span>{formatUpdatedAt(updatedAt)}</span>
+              <CalendarClock className="h-3 w-3 shrink-0 text-amber-600 dark:text-amber-400" />
+              <span className="sm:hidden">{formatCompactUpdatedAt(updatedAt)}</span>
+              <span className="hidden sm:inline">{formatUpdatedAt(updatedAt)}</span>
             </span>
 
             <button

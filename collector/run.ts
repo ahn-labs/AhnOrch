@@ -3,10 +3,12 @@ import { resolve } from 'node:path';
 import { collectFromKopis } from './kopis.ts';
 import { crawlers } from './crawlers/index.ts';
 import { mergeConcerts } from './merge.ts';
+import { syncLocalPosters } from './posters.ts';
 import type { Concert, ConcertsSnapshot, Orchestra, SourceStatus } from './types.ts';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DATA_DIR = resolve(ROOT, 'data');
+const POSTERS_DIR = resolve(ROOT, 'public', 'posters');
 
 try {
   process.loadEnvFile(resolve(ROOT, '.env'));
@@ -121,6 +123,9 @@ async function main() {
     keepPreviousKopis,
     todayIso: today,
   });
+
+  const localPosterCount = await syncLocalPosters(merged, POSTERS_DIR);
+  console.log(`[POSTER] Synced ${localPosterCount} local poster images.`);
 
   const nextSnapshot: ConcertsSnapshot = {
     updatedAt: timestamp,

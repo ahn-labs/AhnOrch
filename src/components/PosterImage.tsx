@@ -10,6 +10,9 @@ interface PosterImageProps {
 function toSafePosterUrl(raw?: string): string | undefined {
   const trimmed = raw?.trim();
   if (!trimmed) return undefined;
+  if (trimmed.startsWith('./')) {
+    return `${import.meta.env.BASE_URL}${trimmed.slice(2)}`;
+  }
   return trimmed.replace(/^http:\/\/(?:www\.)?kopis\.or\.kr\//i, 'https://kopis.or.kr/');
 }
 
