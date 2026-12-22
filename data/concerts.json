@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:33:14+09:00",
+  "updatedAt": "2026-12-22T12:30:26+09:00",
   "sources": [
     {
       "name": "kopis",
@@ -8,8 +8,9 @@
     },
     {
       "name": "crawl:daegu-concert-house",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "name": "crawl:gyeongsan-symphony",
@@ -19,7 +20,7 @@
     {
       "name": "crawl:busan-concert-hall",
       "ok": true,
-      "count": 19
+      "count": 27
     },
     {
       "name": "manual",
@@ -62,7 +63,7 @@
       "posterUrl": "./posters/crawl-busan-253335.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253335",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "kopis-PF304933",
@@ -80,7 +81,7 @@
       "posterUrl": "./posters/kopis-PF304933.jpg",
       "source": "KOPIS",
       "sourceId": "PF304933",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003066",
@@ -116,7 +117,7 @@
       "posterUrl": "./posters/crawl-busan-253345.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253345",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "kopis-PF308877",
@@ -127,16 +128,15 @@
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
       "timeInfo": "금요일(19:30)",
-      "ticketOpenInfo": "2026-12-17 16:00",
       "price": "R석 30,000원, S석 16,000원, H석 10,000원",
       "venue": "대구콘서트하우스 (그랜드홀 (대공연장) )",
+      "cast": "백진현, 대니 구 등",
       "program": "[PROGRAM]\n로시니 - 오페라 “도둑 까치” 서곡\nG. Rossini – Overture to “La gazza ladra”\n \n요한 슈트라우스 1세 - 자유 행진곡, Op.226\nJ. Strauss Sr. – Freiheits-Marsch, Op.226\n \n요제프 슈트라우스 - 여자의 존엄 왈츠, Op.277\nJ. Strauss – Frauenwürde, Op.277\n \n앤더슨 - 타자기\nL. Anderson – The Typewriter\n\n요한 슈트라우스 2세 – 철거 작업자 폴카, Op.269\nJ. Strauss Jr. – Demolierer, Op.269\n\n크라이슬러 - 사랑의 슬픔 (Vn. 대니 구)\nF. Kreisler – Liebesleid\n\n피아졸라 - 리베르탱고 (Vn. 대니 구)\nA. Piazzolla – Libertango\n \n에두아르트 슈트라우스 – 길을 비켜라! 폴카, Op.45\nE. Strauss – Bahn frei!, Op.45\n \n마스네 - 오페라 “타이스” 중 명상곡 (Vn. 대니 구)\nJ. Massenet – Méditation from “Thaïs”\n \n몬티 - 차르다시 (Vn. 대니 구)\nV. Monti – Csárdás\n \n요한 슈트라우스 2세 - 아름답고 푸른 도나우 왈츠, Op.314\nJ. Strauss Jr. – An der schönen blauen Donau, Op.314\n\n※ 공연의 상세 정보는 내부 사정에 따라 변경될 수 있으며, 초등학생 이상 관람 가능합니다.",
       "ticketUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017526",
       "posterUrl": "./posters/kopis-PF308877.jpg",
       "source": "KOPIS",
       "sourceId": "PF308877",
-      "updatedAt": "2026-12-21T10:33:14+09:00",
-      "cast": "백진현, 대니 구 등"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253364",
@@ -153,7 +153,7 @@
       "posterUrl": "./posters/crawl-busan-253364.webp",
       "source": "CRAWL",
       "sourceId": "busan-253364",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003080",
@@ -187,7 +187,7 @@
       "posterUrl": "./posters/crawl-busan-253362.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253362",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253354",
@@ -204,7 +204,7 @@
       "posterUrl": "./posters/crawl-busan-253354.webp",
       "source": "CRAWL",
       "sourceId": "busan-253354",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003110",
@@ -243,24 +243,6 @@
       "updatedAt": "2026-12-21T10:33:14+09:00"
     },
     {
-      "id": "crawl-dch-SC_00000000000000003112",
-      "orchestraId": "daegu-symphony",
-      "orchestraName": "대구시립교향악단",
-      "region": "대구",
-      "title": "대구시립교향악단 〈제532회 정기연주회: THE PLANETS〉",
-      "startDate": "2027-02-19",
-      "endDate": "2027-02-19",
-      "timeInfo": "금요일(19:30)",
-      "price": "R석 3만원, S석 1만6천원, H석 1만원",
-      "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "홀스트 - 행성, Op.32\nG. Holst - The Planets, Op. 32\n1. Mars, the Bringer of War.\n2. Venus, the Bringer of Peace.\n3. Mercury, the Winged Messenger.\n4. Jupiter, the Bringer of Jollity.\n5. Saturn, the Bringer of Old Age.\n6. Uranus, the Magician.\n7. Neptune, the Mystic.\n연주시간 약 50분\n콜린 매튜스 - 명왕성, 갱신하는 자\nColin Matthews - Pluto, the Renewer\n연주시간 약 6분",
-      "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003112",
-      "posterUrl": "./posters/crawl-dch-SC_00000000000000003112.jpg",
-      "source": "CRAWL",
-      "sourceId": "SC_00000000000000003112",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
-    },
-    {
       "id": "crawl-busan-253369",
       "orchestraId": "busan-concert-hall",
       "orchestraName": "부산콘서트홀 · 대관",
@@ -275,7 +257,7 @@
       "posterUrl": "./posters/crawl-busan-253369.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253369",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253372",
@@ -292,7 +274,7 @@
       "posterUrl": "./posters/crawl-busan-253372.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253372",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003084",
@@ -327,7 +309,7 @@
       "posterUrl": "./posters/crawl-busan-253355.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253355",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003088",
@@ -382,7 +364,7 @@
       "updatedAt": "2026-12-21T10:33:14+09:00"
     },
     {
-      "id": "crawl-busan-253376",
+      "id": "crawl-busan-253398",
       "orchestraId": "busan-concert-hall",
       "orchestraName": "부산콘서트홀 · 기획",
       "region": "부산",
@@ -391,12 +373,12 @@
       "endDate": "2027-03-25",
       "timeInfo": "목요일(19:30)",
       "price": "-",
-      "venue": "부산콘서트홀 (콘서트홀)",
-      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253376",
-      "posterUrl": "./posters/crawl-busan-253376.jpg",
+      "venue": "부산콘서트홀 (챔버홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253398",
+      "posterUrl": "./posters/crawl-busan-253398.jpg",
       "source": "CRAWL",
-      "sourceId": "busan-253376",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "sourceId": "busan-253398",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "kopis-PF308447",
@@ -414,7 +396,7 @@
       "posterUrl": "./posters/kopis-PF308447.gif",
       "source": "KOPIS",
       "sourceId": "PF308447",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003105",
@@ -467,7 +449,7 @@
       "posterUrl": "./posters/kopis-PF308592.jpg",
       "source": "KOPIS",
       "sourceId": "PF308592",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253389",
@@ -484,7 +466,7 @@
       "posterUrl": "./posters/crawl-busan-253389.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253389",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "kopis-PF308559",
@@ -502,7 +484,7 @@
       "posterUrl": "./posters/kopis-PF308559.jpg",
       "source": "KOPIS",
       "sourceId": "PF308559",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003111",
@@ -538,7 +520,7 @@
       "posterUrl": "./posters/crawl-busan-253380.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253380",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003081",
@@ -593,7 +575,7 @@
       "posterUrl": "./posters/crawl-busan-253377.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253377",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253391",
@@ -610,7 +592,7 @@
       "posterUrl": "./posters/crawl-busan-253391.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253391",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003109",
@@ -663,7 +645,7 @@
       "posterUrl": "./posters/crawl-busan-253393.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253393",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253392",
@@ -680,7 +662,7 @@
       "posterUrl": "./posters/crawl-busan-253392.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253392",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003108",
@@ -733,7 +715,7 @@
       "posterUrl": "./posters/crawl-busan-253384.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253384",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253383",
@@ -750,7 +732,7 @@
       "posterUrl": "./posters/crawl-busan-253383.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253383",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253385",
@@ -767,7 +749,7 @@
       "posterUrl": "./posters/crawl-busan-253385.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253385",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-busan-253388",
@@ -784,7 +766,58 @@
       "posterUrl": "./posters/crawl-busan-253388.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253388",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253386",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "프란체스코 코르티 하프시코드 리사이틀(예정)",
+      "startDate": "2027-10-05",
+      "endDate": "2027-10-05",
+      "timeInfo": "화요일(19:30)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253386",
+      "posterUrl": "./posters/crawl-busan-253386.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253386",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253390",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "어텀 페스티벌",
+      "startDate": "2027-10-08",
+      "endDate": "2027-10-17",
+      "timeInfo": "-",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253390",
+      "posterUrl": "./posters/crawl-busan-253390.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253390",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253381",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "아르비드 가스트 오르간 리사이틀",
+      "startDate": "2027-10-16",
+      "endDate": "2027-10-16",
+      "timeInfo": "토요일(17:00)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253381",
+      "posterUrl": "./posters/crawl-busan-253381.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253381",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003082",
@@ -803,6 +836,91 @@
       "source": "CRAWL",
       "sourceId": "SC_00000000000000003082",
       "updatedAt": "2026-12-21T10:33:14+09:00"
+    },
+    {
+      "id": "crawl-busan-253378",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "손열음 피아노 리사이틀",
+      "startDate": "2027-11-05",
+      "endDate": "2027-11-05",
+      "timeInfo": "금요일(19:30)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253378",
+      "posterUrl": "./posters/crawl-busan-253378.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253378",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253387",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "율리안 프레가르디앙의 슈베르트 <겨울 나그네>",
+      "startDate": "2027-11-25",
+      "endDate": "2027-11-25",
+      "timeInfo": "목요일(19:30)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253387",
+      "posterUrl": "./posters/crawl-busan-253387.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253387",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253394",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "HELLO 오르간 2",
+      "startDate": "2027-12-02",
+      "endDate": "2027-12-02",
+      "timeInfo": "목요일(11:00)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253394",
+      "posterUrl": "./posters/crawl-busan-253394.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253394",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253379",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "유스투스 아이히혼 피아노 리사이틀",
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-11",
+      "timeInfo": "목요일(19:30)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253379",
+      "posterUrl": "./posters/crawl-busan-253379.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253379",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
+    },
+    {
+      "id": "crawl-busan-253382",
+      "orchestraId": "busan-concert-hall",
+      "orchestraName": "부산콘서트홀 · 기획",
+      "region": "부산",
+      "title": "뱅상 뒤부아 오르간 리사이틀 <사랑하는 파리>",
+      "startDate": "2027-12-15",
+      "endDate": "2027-12-15",
+      "timeInfo": "수요일(19:30)",
+      "price": "-",
+      "venue": "부산콘서트홀 (콘서트홀)",
+      "ticketUrl": "https://classicbusan.busan.go.kr/product/ko/performance/253382",
+      "posterUrl": "./posters/crawl-busan-253382.jpg",
+      "source": "CRAWL",
+      "sourceId": "busan-253382",
+      "updatedAt": "2026-12-22T12:30:26+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003083",
