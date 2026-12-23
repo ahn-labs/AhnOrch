@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-22T12:30:26+09:00",
+  "updatedAt": "2026-12-23T11:55:43+09:00",
   "sources": [
     {
       "name": "kopis",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "name": "crawl:daegu-concert-house",
@@ -19,8 +20,9 @@
     },
     {
       "name": "crawl:busan-concert-hall",
-      "ok": true,
-      "count": 27
+      "ok": false,
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "name": "manual",
@@ -29,25 +31,6 @@
     }
   ],
   "concerts": [
-    {
-      "id": "crawl-dch-SC_00000000000000002902",
-      "orchestraId": "daegu-concert-house",
-      "orchestraName": "대구콘서트하우스 · Classic ON",
-      "region": "대구",
-      "title": "소프라노 박예솔 & 바리톤 임봉석 듀오 리사이틀",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "timeInfo": "화요일(19:30)",
-      "ticketOpenInfo": "2026-07-02 14:00",
-      "price": "전석 1만원",
-      "venue": "대구콘서트하우스 (챔버홀)",
-      "program": "윤학준 – 마중\nSop. 박예솔, Bar. 임봉석\n장일남 – 신고산 타령\nBar. 임봉석\n진규영 – 밀양 아리랑\nSop. 박예솔\n김효근 – 눈\nSop. 박예솔, Bar. 임봉석\n이원주 – May Arirang (메이 아리랑)\nSop. 박예솔, Bar. 임봉석\nINTERMISSION\nR. Wagner - “O du mein holder Abendstern” from Opera <Tannhäuser>\n바그너 – 오페라 <탄호이저> 중 “오, 나의 사랑스러운 저녁 별이여”\nBar. 임봉석\nG. Rossini - “Una voce poco fa” from Opera <Il Barbiere di Siviglia>\n로시니 – 오페라 <세비야의 이발사> 중 “방금 들린 그대 음성”\nSop. 박예솔\nG. Rossin - “Dunque Io son” from Opera <Il Barbiere di Siviglia>\n로시니 – 오페라 <세비야의 이발사> 중 “그게 바로 저에요”\nSop. 박예솔, Bar. 임봉석\nF. Lehár - “Lippen Schweigen” from Operetta <Die Lustige Witwe>\n레하르 – 오페레타 <유쾌한 미망인> 중 “입술은 침묵하고”\nSop. 박예솔, Bar. 임봉석\nG. Verdi - “Figlia!… Mio padre!” from Opera <Rigoletto>\n베르디 – 오페라 <리골레토> 중 “딸아! 나의 아버지!”\nSop. 박예솔, Bar. 임봉석\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
-      "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000002902",
-      "posterUrl": "./posters/crawl-dch-SC_00000000000000002902.jpg",
-      "source": "CRAWL",
-      "sourceId": "SC_00000000000000002902",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
-    },
     {
       "id": "crawl-busan-253335",
       "orchestraId": "busan-concert-hall",
