@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:55:45+09:00",
+  "updatedAt": "2026-12-25T11:46:16+09:00",
   "sources": [
     {
       "name": "kopis",
@@ -30,25 +30,6 @@
   ],
   "concerts": [
     {
-      "id": "crawl-dch-SC_00000000000000003066",
-      "orchestraId": "daegu-concert-house",
-      "orchestraName": "대구콘서트하우스 · 특별연주회",
-      "region": "대구",
-      "title": "크리스마스 콘서트 - Merry GREEN Christmas!",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "timeInfo": "목요일(19:30)",
-      "ticketOpenInfo": "2026-11-17 14:00",
-      "price": "R석 5만원 / S석 3만원",
-      "venue": "대구콘서트하우스 (그랜드홀)",
-      "program": "N. Paganini - Caprice No.24\n파가니니 – 카프리스 24번\nE. Séjourné - Concerto for Marimba and String orchetsra\n세죠네 – 마림바 협주곡\nⅢ. Rythmique, Energique\nC. Debussy- Clair de lune\n드뷔시 – 달빛\nJ. Massenet – Méditation from Thaïs\n마스네 – 타이스의 명상곡\nP. Sarasate – Zigeunerweisen\n사라사테 – 지고이네바이젠\nC. Saint-Saëns- Danse Bacchanale from Opera <Samson et Dalila>\n생상스 – 오페라 <삼손과 데릴라> 중 바카날레 춤\nL. Anderson- Sleigh Ride\n르로이 앤더슨 – 썰매 타기\nL. Anderson- A Christmas Festival\n르로이 앤더슨 – 크리스마스 페스티벌\n본 공연의 프로그램은 연주자의 사정에 의해 사전 공지 없이 변경될 수 있습니다.",
-      "ticketUrl": "https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000012&menu_link=%2Ffront%2Fschedule%2FconcertScheduleDetailView.do&con_id=SC_00000000000000003066",
-      "posterUrl": "./posters/crawl-dch-SC_00000000000000003066.jpg",
-      "source": "CRAWL",
-      "sourceId": "SC_00000000000000003066",
-      "updatedAt": "2026-12-21T10:33:14+09:00"
-    },
-    {
       "id": "crawl-busan-253345",
       "orchestraId": "busan-concert-hall",
       "orchestraName": "부산콘서트홀 · 대관",
@@ -63,7 +44,7 @@
       "posterUrl": "./posters/crawl-busan-253345.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253345",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "kopis-PF308877",
@@ -82,7 +63,7 @@
       "posterUrl": "./posters/kopis-PF308877.jpg",
       "source": "KOPIS",
       "sourceId": "PF308877",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253364",
@@ -99,7 +80,7 @@
       "posterUrl": "./posters/crawl-busan-253364.webp",
       "source": "CRAWL",
       "sourceId": "busan-253364",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253399",
@@ -116,7 +97,7 @@
       "posterUrl": "./posters/crawl-busan-253399.webp",
       "source": "CRAWL",
       "sourceId": "busan-253399",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003080",
@@ -150,7 +131,7 @@
       "posterUrl": "./posters/crawl-busan-253362.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253362",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253400",
@@ -167,7 +148,7 @@
       "posterUrl": "./posters/crawl-busan-253400.webp",
       "source": "CRAWL",
       "sourceId": "busan-253400",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253354",
@@ -184,7 +165,7 @@
       "posterUrl": "./posters/crawl-busan-253354.webp",
       "source": "CRAWL",
       "sourceId": "busan-253354",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003110",
@@ -237,7 +218,7 @@
       "posterUrl": "./posters/crawl-busan-253369.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253369",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253372",
@@ -254,7 +235,7 @@
       "posterUrl": "./posters/crawl-busan-253372.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253372",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003084",
@@ -289,7 +270,7 @@
       "posterUrl": "./posters/crawl-busan-253355.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253355",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003088",
@@ -358,7 +339,7 @@
       "posterUrl": "./posters/crawl-busan-253398.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253398",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "kopis-PF308447",
@@ -376,7 +357,7 @@
       "posterUrl": "./posters/kopis-PF308447.gif",
       "source": "KOPIS",
       "sourceId": "PF308447",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003105",
@@ -429,7 +410,7 @@
       "posterUrl": "./posters/kopis-PF308592.jpg",
       "source": "KOPIS",
       "sourceId": "PF308592",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253389",
@@ -445,7 +426,7 @@
       "posterUrl": "./posters/crawl-busan-253389.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253389",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "kopis-PF308559",
@@ -463,7 +444,7 @@
       "posterUrl": "./posters/kopis-PF308559.jpg",
       "source": "KOPIS",
       "sourceId": "PF308559",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003111",
@@ -499,7 +480,7 @@
       "posterUrl": "./posters/crawl-busan-253380.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253380",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003081",
@@ -554,7 +535,7 @@
       "posterUrl": "./posters/crawl-busan-253377.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253377",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253391",
@@ -571,7 +552,7 @@
       "posterUrl": "./posters/crawl-busan-253391.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253391",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003109",
@@ -623,7 +604,7 @@
       "posterUrl": "./posters/crawl-busan-253393.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253393",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253392",
@@ -640,7 +621,7 @@
       "posterUrl": "./posters/crawl-busan-253392.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253392",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003108",
@@ -693,7 +674,7 @@
       "posterUrl": "./posters/crawl-busan-253384.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253384",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253383",
@@ -710,7 +691,7 @@
       "posterUrl": "./posters/crawl-busan-253383.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253383",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253385",
@@ -726,7 +707,7 @@
       "posterUrl": "./posters/crawl-busan-253385.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253385",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253388",
@@ -743,7 +724,7 @@
       "posterUrl": "./posters/crawl-busan-253388.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253388",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253386",
@@ -759,7 +740,7 @@
       "posterUrl": "./posters/crawl-busan-253386.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253386",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253390",
@@ -775,7 +756,7 @@
       "posterUrl": "./posters/crawl-busan-253390.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253390",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253381",
@@ -792,7 +773,7 @@
       "posterUrl": "./posters/crawl-busan-253381.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253381",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003082",
@@ -827,7 +808,7 @@
       "posterUrl": "./posters/crawl-busan-253378.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253378",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253387",
@@ -843,7 +824,7 @@
       "posterUrl": "./posters/crawl-busan-253387.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253387",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253394",
@@ -859,7 +840,7 @@
       "posterUrl": "./posters/crawl-busan-253394.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253394",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253379",
@@ -876,7 +857,7 @@
       "posterUrl": "./posters/crawl-busan-253379.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253379",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-busan-253382",
@@ -893,7 +874,7 @@
       "posterUrl": "./posters/crawl-busan-253382.jpg",
       "source": "CRAWL",
       "sourceId": "busan-253382",
-      "updatedAt": "2026-12-24T11:55:45+09:00"
+      "updatedAt": "2026-12-25T11:46:16+09:00"
     },
     {
       "id": "crawl-dch-SC_00000000000000003083",
